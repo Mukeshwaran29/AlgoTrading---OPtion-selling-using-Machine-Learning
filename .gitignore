@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+*.so
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Data
+data/raw/
+data/processed/
+data/*.csv
+data/*.parquet
+
+# Models (binaries can be regenerated)
+models/*.onnx
+models/*.pkl
+models/*.json
+!models/category_model.onnx
+
+# Reports
+reports/*.html
+reports/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# uv
+.cache/
